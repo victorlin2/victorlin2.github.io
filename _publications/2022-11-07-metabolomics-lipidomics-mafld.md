@@ -8,7 +8,7 @@ date: 2022-11-07
 venue: 'Metabolites'
 #slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://doi.org/10.3390/metabo12111081'
-#bibtexurl: 'https://xiangpinglin.github.io/files/2022-11-07-metabolomics-lipidomics-mafld.bib'
+bibtexurl: 'https://xiangpinglin.github.io/files/2022-11-07-metabolomics-lipidomics-mafld.bib'
 citation: 'Lin X, Liu X, Triba MN, Bouchemal N, Liu Z, Walker DI, Palama T, Le Moyec L, Ziol M, Helmy N, Vons C, Xu G, Prip-Buus C, Savarin P. Plasma Metabolomic and Lipidomic Profiling of Metabolic Dysfunction-Associated Fatty Liver Disease in Humans Using an Untargeted Multiplatform Approach. Metabolites. 2022 Nov 8;12(11):1081. doi: 10.3390/metabo12111081.'
 ---
 
