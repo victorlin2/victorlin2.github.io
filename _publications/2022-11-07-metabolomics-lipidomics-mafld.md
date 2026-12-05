@@ -3,13 +3,13 @@ title: "Plasma Metabolomic and Lipidomic Profiling of Metabolic Dysfunction-Asso
 collection: publications
 category: manuscripts
 permalink: /publication/2022-11-07-metabolomics-lipidomics-mafld
-excerpt: 'The objectives of our study were three-fold: (1) describe the relative plasma metabolome and lipidome changes in ST and NASH compared to health control (HC) obese patients; (2) investigate whether plasma metabolomic and lipidomic analysis could help to uncover potential metabolic markers or metabolic pathways associated with MAFLD, if any; (3) identify clinical, metabolomic and lipidomic patterns associated with the disease with the help of a computational multiblock omics framework.'
+excerpt: 'The objectives of our study were three-fold: 1. describe the relative plasma metabolome and lipidome changes in ST and NASH compared to health control (HC) obese patients; 2. investigate whether plasma metabolomic and lipidomic analysis could help to uncover potential metabolic markers or metabolic pathways associated with MAFLD, if any; 3. identify clinical, metabolomic and lipidomic patterns associated with the disease with the help of a computational multiblock omics framework.'
 date: 2022-11-07
 venue: 'Metabolites'
 #slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://doi.org/10.3390/metabo12111081'
-bibtexurl: 'https://xiangpinglin.github.io/files/2022-11-07-metabolomics-lipidomics-mafld.bib'
-#citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+#bibtexurl: 'https://xiangpinglin.github.io/files/2022-11-07-metabolomics-lipidomics-mafld.bib'
+citation: 'Lin X, Liu X, Triba MN, Bouchemal N, Liu Z, Walker DI, Palama T, Le Moyec L, Ziol M, Helmy N, Vons C, Xu G, Prip-Buus C, Savarin P. Plasma Metabolomic and Lipidomic Profiling of Metabolic Dysfunction-Associated Fatty Liver Disease in Humans Using an Untargeted Multiplatform Approach. Metabolites. 2022 Nov 8;12(11):1081. doi: 10.3390/metabo12111081.'
 ---
 
 Abstract
